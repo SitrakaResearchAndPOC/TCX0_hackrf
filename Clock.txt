@@ -1,0 +1,2 @@
+https://github.com/dodgymike/hackrf-wiki/blob/master/HackRF-One.md
+https://f1atb.fr/index.php/2020/05/26/tcxo-installation-on-hackrf/
